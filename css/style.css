@@ -21,7 +21,33 @@
     --font-secondary: "Google Sans Flex", Georgia, serif;
 }
 
-/* application de police à tous les élements */
+/* application de police à tous les éléments du document et désactivation du glisser-déposer */
 *{
     font-family: var(--font-primary);
+    -webkit-user-drag: none;
+}
+
+/* style du titre principal */
+#main-title{
+    color: #b22a00;
+    font-weight: 800;
+}
+
+/* style de text des actions rapides */
+.quick-actions-text{
+    font-family: var(--font-secondary);
+    color: #b22a00;
+}
+
+/* animation des actions rapides */
+.quick-actions{
+    transition: transform 0.2s;
+}
+
+.quick-actions:hover{
+    transform: translateY(-10px);
+}
+
+.quick-actions:active{
+    transform: translateY(0px);
 }
