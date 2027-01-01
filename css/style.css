@@ -108,6 +108,12 @@
     transform: translateY(5px);
 }
 
+/* style de footer */
+footer{
+    background-color: #FAF1F0;
+    color: #262626;
+}
+
 /* marge horizontale personnalisée sur les écrans larges */
 @media (min-width: 992px) {
     .mx-lg-7 {
