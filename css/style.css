@@ -51,3 +51,19 @@
 .quick-actions:active{
     transform: translateY(0px);
 }
+
+/* style de text des cartes featured */
+.card-secondary-title.featured{
+    color: #b22a00;
+}
+
+.card-title.featured{
+    color: #262626;
+    font-weight: 800;
+    font-size: xx-large;
+}
+
+.card-text.featured{
+    color: #4D4D4D;
+    line-height: 24px;
+}
