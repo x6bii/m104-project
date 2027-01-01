@@ -7,10 +7,21 @@
     font-display: swap;
 }
 
-:root {
-    --font-title: "Google Sans Flex", Georgia, serif;
+@font-face {
+    font-family: "Glory";
+    src: url("../assets/fonts/Glory.ttf") format("truetype");
+    font-weight: 100 800;
+    font-style: normal;
+    font-display: swap;
 }
 
+/* declaration des variables global */
+:root {
+    --font-primary: "Glory", Georgia, serif;
+    --font-secondary: "Google Sans Flex", Georgia, serif;
+}
+
+/* application de police à tous les élements */
 *{
-    font-family: var(--font-title);
+    font-family: var(--font-primary);
 }
