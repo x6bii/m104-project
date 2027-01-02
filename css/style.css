@@ -27,16 +27,14 @@
     -webkit-user-drag: none;
 }
 
-/* style du titre principal */
-#main-title{
+/* couleur des titres principal */
+.main-color{
     color: #b22a00;
-    font-weight: 800;
 }
 
 /* style de text des actions rapides */
 .quick-actions-text{
     font-family: var(--font-secondary);
-    color: #b22a00;
 }
 
 /* animation des actions rapides */
@@ -53,10 +51,6 @@
 }
 
 /* style de text des cartes featured */
-.card-secondary-title.featured{
-    color: #b22a00;
-}
-
 .card-title.featured{
     color: #262626;
     font-weight: 800;
