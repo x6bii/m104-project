@@ -27,14 +27,14 @@
     -webkit-user-drag: none;
 }
 
+/* police secondaire */
+.secondary-font{
+    font-family: var(--font-secondary);
+}
+
 /* couleur des titres principal */
 .main-color{
     color: #b22a00;
-}
-
-/* style de text des actions rapides */
-.quick-actions-text{
-    font-family: var(--font-secondary);
 }
 
 /* animation des actions rapides */
@@ -108,10 +108,23 @@ footer{
     color: #262626;
 }
 
+/* style de lien active */
+.active{
+    color: #b22a00 !important;
+}
+
+/* positionnement personnalisé en haut de 30 % */
+.top-30{
+    top: 30%;
+}
+
 /* marge horizontale personnalisée sur les écrans larges */
 @media (min-width: 992px) {
     .mx-lg-7 {
     margin-left: 6rem !important;
     margin-right: 6rem !important;
-  }
+    }
+    .top-lg-40{
+        top: 38%;
+    }
 }
